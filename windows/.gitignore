@@ -1,0 +1,31 @@
+# AI models & vision projectors (too large for GitHub — user downloads .gguf separately)
+models/
+*.gguf
+*.bin
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# Downloaded runtimes & compiled binaries (installed via setup.bat)
+llama-cpp/
+vendor/
+*.exe
+*.dll
+*.pdb
+
+# Personal data & runtime state
+chats/
+summaries/
+workspace/
+config.json
+projects.json
+chat_titles.json
+mcp_servers.json
+llama_native.log
+crash.log
+/.runtime-stage-*/
+/.runtime-previous-*/
+*.tmp
+*.part
