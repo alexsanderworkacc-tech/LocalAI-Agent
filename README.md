@@ -39,3 +39,7 @@ See the platform guides for individual settings and controls. [Windows guide](wi
 The Windows build, installation and inference were tested on Windows. The macOS client's interface, response streaming and tool flow were tested on Windows. Native macOS permissions, Keychain and desktop input still need on-device verification.
 
 The platform folders contain source code and setup scripts. Models, runtime binaries and personal files are kept outside version control.
+
+## Support the project
+
+If you enjoy using LocalAI Agent, you can support its development. [Donate via DonationAlerts](https://www.donationalerts.com/r/alexanderworky)

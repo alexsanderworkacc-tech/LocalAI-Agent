@@ -39,3 +39,7 @@ LocalAI Agent 是一款基于 llama.cpp 的桌面客户端，用于在本机运�
 Windows 版本已在 Windows 上验证构建、安装和模型推理。macOS 客户端的界面、流式响应和工具调用流程也在 Windows 上进行了验证。原生 macOS 的系统权限、钥匙串和桌面输入仍需在 Mac 上验证。
 
 仓库包含源代码、安装脚本和文档。模型、下载的运行时及个人数据不纳入版本控制。
+
+## 支持项目
+
+如果你喜欢 LocalAI Agent，欢迎支持项目的持续开发。[通过 DonationAlerts 捐赠](https://www.donationalerts.com/r/alexanderworky)
